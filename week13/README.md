@@ -1,7 +1,7 @@
 # Week 13 Assignment
 
 ## TP, FP, TN, and FN
-R script: [1_count_results.r](https://github.com/amygchoi/appbio-2026/tree/main/week13/src/1_count_results.R)
+R script: [1_count_results.R](https://github.com/amygchoi/appbio-2026/tree/main/week13/src/1_count_results.R)
 
 The differential expression results from edgeR and DESeq2 were compared with the known state of each simulated gene using an FDR threshold of 0.05.
 - TP: `Changed` genes with FDR < 0.05.
@@ -18,7 +18,7 @@ The differential expression results from edgeR and DESeq2 were compared with the
 ```
 
 ## Investigation of FP and FN in edgeR
-R script: [2_inspect_errors_edgeR.r](https://github.com/amygchoi/appbio-2026/tree/main/week13/src/2_inspect_errors_edgeR.R)
+R script: [2_inspect_errors_edgeR.R](https://github.com/amygchoi/appbio-2026/tree/main/week13/src/2_inspect_errors_edgeR.R)
 
 To understand why edgeR misclassified some genes, I examined the simulated counts and differential expression results of false positive and false negative genes.
 
@@ -88,7 +88,7 @@ Two FP genes (GENE-5376 and GENE-8127) and two FN genes (GENE-248 and GENE-582) 
 4. GENE-434 showed a decrease in expression in group B compared to group A. The average expression decreased from 45.6 to 19.0, corresponding to an approximately 58.3% reduction. Although the raw p value was below 0.05, the FDR was 0.343, exceeding the significant threshold of 0.05. This suggests that the observed expression difference was not sufficiently significant after multiple-testing correction. Therefore, edgeR failed to identify this gene, resulting in a FN.
 
 ## Comparison of edgeR and DESeq2
-R script: [3_compare_methods.r](https://github.com/amygchoi/appbio-2026/tree/main/week13/src/3_compare_methods.R)
+R script: [3_compare_methods.R](https://github.com/amygchoi/appbio-2026/tree/main/week13/src/3_compare_methods.R)
 
 To determine whether edgeR and DESeq2 produce the same results, I compared the genes identified as differentially expressed by each method using an FDR threshold of 0.05.
 
@@ -128,7 +128,7 @@ To determine whether edgeR and DESeq2 produce the same results, I compared the g
 10 GENE-83   FALSE TRUE  
 11 GENE-663  FALSE TRUE  
 12 GENE-755  FALSE TRUE  
-13 GENE-871  FALSE TRUE  
+13 GENE-871  FALSE TRUE  ß
 14 GENE-1874 FALSE TRUE  
 15 GENE-4717 FALSE TRUE  
 16 GENE-5780 FALSE TRUE  
@@ -137,7 +137,7 @@ To determine whether edgeR and DESeq2 produce the same results, I compared the g
 ```
 
 ## More accurate method?
-R script: [4_evaluate_performance.r](https://github.com/amygchoi/appbio-2026/tree/main/week13/src/4_evaluate_performance.R)
+R script: [4_evaluate_performance.R](https://github.com/amygchoi/appbio-2026/tree/main/week13/src/4_evaluate_performance.R)
 
 To evaluate the performance of edgeR and DESeq2, I calculated four performance metrics using TP, FP, TN, and FN.
 
