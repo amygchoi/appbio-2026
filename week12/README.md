@@ -63,7 +63,7 @@ Summarizes gene expression across sample groups by calculating mean gene counts,
    UHR            >1000          5
 ```
 
-#### 3. `compare_transcript_counts.R`
+#### 3. `combine_transcript_counts.R`
 
 Combines Salmon-estimated transcript counts across samples into a single transcript count matrix and adds gene annotations using a GTF file.
 
