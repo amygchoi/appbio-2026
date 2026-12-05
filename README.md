@@ -17,3 +17,4 @@ Weekly assignments will be posted in this repository.
 * Week 11: https://github.com/amygchoi/appbio-2026/tree/main/week11
 * Week 12: https://github.com/amygchoi/appbio-2026/tree/main/week12
 * Week 13: https://github.com/amygchoi/appbio-2026/tree/main/week13
+* Week 14: https://github.com/amygchoi/appbio-2026/tree/main/week14
