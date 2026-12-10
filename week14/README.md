@@ -216,4 +216,7 @@ Both PCA plots show clear separation between the NT and NaP groups. PC1 explains
 
 ## Heatmap Plots
 
+![heatmap all](png/heatmap_all.png)
+![heatmap deg](png/heatmap_deg.png)
+
 Both heatmaps show clear separation between the NT and NaP groups, with replicates clustering together. The top 50 variable genes and the top 50 variable DEGs exhibit highly similar expression patterns. Most selected genes show lower relative expression in NaP, while genes such as pfkB and pmtR show higher relative expression.
